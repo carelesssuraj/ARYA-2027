@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ARYA 2027 — a campus techno-cultural festival. Two worlds. One pulse.">
+  <title>ARYA 2027 — Interlinked</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <header class="site-header">
+    <a href="#home" class="brand" aria-label="ARYA home">A R Y A<span>2027</span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#register">Register</a>
+    </nav>
+    <div class="header-tools">
+      <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch to light mode" title="Switch theme">☀</button>
+      <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="fusion-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-mark">
+          <h1 class="wordmark"><span class="sr-only">ARYA</span><span aria-hidden="true" class="glyph glyph-a"></span><span aria-hidden="true" class="glyph glyph-r"></span><span aria-hidden="true" class="glyph glyph-y"></span><span aria-hidden="true" class="glyph glyph-a"></span></h1>
+          <span class="year">2027</span>
+        </div>
+        <p class="hero-description">TECHNO-CULTURAL FESTIVAL</p>
+        <p class="tagline">Two worlds. One pulse.</p>
+        <p class="event-date">13–14 February 2027 · IIT Kharagpur</p>
+        <a class="button hero-button" href="#events">Explore the fest <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About">↓</a>
+    </section>
+    <div class="ticker" aria-hidden="true"><span>CODE ◆ CREATE ◆ PERFORM ◆ CONNECT ◆ INNOVATE ◆ EXPRESS ◆ CODE ◆ CREATE ◆ PERFORM ◆ CONNECT ◆ INNOVATE ◆ EXPRESS ◆</span></div>
+    <section id="about" class="section about reveal">
+      <div class="section-copy">
+        <p class="eyebrow">INTERLINKED / 2027</p>
+        <h2>Where two worlds <em>become one.</em></h2>
+        <p>ARYA is a celebration of the minds that build and the hearts that create. From code and robotics to music, dance and visual art, our campus brings engineering and expression together for two days of collaboration, competition and discovery.</p>
+        <a href="#events" class="text-link">Discover your arena ↗</a>
+      </div>
+      <div class="about-visual" aria-hidden="true"><span>TECH</span><span>CULTURE</span></div>
+    </section>
+    <section class="countdown-section reveal" aria-label="Countdown to festival">
+      <div><p class="eyebrow">THE COUNTDOWN</p><h2>Time until we interlink.</h2></div>
+      <div class="countdown"><div><strong id="days">--</strong><span>Days</span></div><div><strong id="hours">--</strong><span>Hours</span></div><div><strong id="minutes">--</strong><span>Minutes</span></div><div><strong id="seconds">--</strong><span>Seconds</span></div></div>
+    </section>
+    <section id="events" class="section events reveal">
+      <div class="section-head"><div><p class="eyebrow">FIND YOUR FREQUENCY</p><h2>Choose your arena.</h2></div><p>Build something new, share your art, or find the space in between.</p></div>
+      <div class="filter-bar" aria-label="Filter activities">
+        <button class="filter active" data-filter="all" aria-pressed="true">All events</button>
+        <button class="filter" data-filter="tech" aria-pressed="false">Technical</button>
+        <button class="filter" data-filter="culture" aria-pressed="false">Cultural</button>
+        <button class="filter" data-filter="fusion" aria-pressed="false">Fusion</button>
+      </div>
+      <div id="event-grid" class="event-grid">
+        <article class="event-card tech" data-category="tech"><div class="event-photo photo-code" aria-hidden="true"></div><p class="category">TECHNICAL · 13 FEB</p><h3>Code Current</h3><p>Race the clock in a collaborative coding challenge built for curious problem solvers.</p><button class="event-register" data-event="Code Current">Register ↗</button></article>
+        <article class="event-card culture" data-category="culture"><div class="event-photo photo-rhythm" aria-hidden="true"></div><p class="category">CULTURAL · 13 FEB</p><h3>Rhythm Relay</h3><p>Bring your sound to the stage in a live music and performance showcase.</p><button class="event-register" data-event="Rhythm Relay">Register ↗</button></article>
+        <article class="event-card fusion" data-category="fusion"><div class="event-photo photo-pixel" aria-hidden="true"></div><p class="category">FUSION · 14 FEB</p><h3>Pixel & Pulse</h3><p>Transform interactive visuals and technology into an original artistic experience.</p><button class="event-register" data-event="Pixel &amp; Pulse">Register ↗</button></article>
+        <article class="event-card tech" data-category="tech"><div class="event-photo photo-robo" aria-hidden="true"></div><p class="category">TECHNICAL · 14 FEB</p><h3>Robo Circuit</h3><p>Design, navigate and test a robot through a technical obstacle course.</p><button class="event-register" data-event="Robo Circuit">Register ↗</button></article>
+        <article class="event-card culture" data-category="culture"><div class="event-photo photo-motion" aria-hidden="true"></div><p class="category">CULTURAL · 14 FEB</p><h3>Motion Canvas</h3><p>Tell a story through choreography, movement and visual expression.</p><button class="event-register" data-event="Motion Canvas">Register ↗</button></article>
+        <article class="event-card fusion" data-category="fusion"><div class="event-photo photo-finale" aria-hidden="true"></div><p class="category">FUSION · 14 FEB</p><h3>Interlinked Finale</h3><p>Experience a finale bringing digital art, live performance and innovation together.</p><button class="event-register" data-event="Interlinked Finale">Register ↗</button></article>
+      </div>
+    </section>
+    <section id="schedule" class="section schedule reveal">
+      <div class="section-head"><div><p class="eyebrow">TWO DAYS / ONE PULSE</p><h2>Festival schedule.</h2></div><p>Plan your journey through tech, culture and everything in between.</p></div>
+      <div class="day-tabs" aria-label="Festival days"><button class="day active" data-day="1" aria-pressed="true">13 FEB <span>Saturday · The ignition</span></button><button class="day" data-day="2" aria-pressed="false">14 FEB <span>Sunday · The connection</span></button></div>
+      <div id="day-1" class="timeline">
+        <article><time>09:00</time><div><h3>Opening ceremony</h3><p>Welcome to ARYA — Main stage</p></div><span>FUSION</span></article>
+        <article><time>10:00</time><div><h3>Code Current</h3><p>Team coding challenge — Innovation lab</p></div><span>TECH</span></article>
+        <article><time>15:00</time><div><h3>Rhythm Relay</h3><p>Live music showcase — Open air stage</p></div><span>CULTURE</span></article>
+      </div>
+      <div id="day-2" class="timeline" hidden>
+        <article><time>09:30</time><div><h3>Robo Circuit</h3><p>Robotics obstacle course — Innovation lab</p></div><span>TECH</span></article>
+        <article><time>12:00</time><div><h3>Pixel &amp; Pulse</h3><p>Interactive digital arts — Creative studio</p></div><span>FUSION</span></article>
+        <article><time>15:00</time><div><h3>Motion Canvas</h3><p>Dance and movement — Open air stage</p></div><span>CULTURE</span></article>
+        <article><time>18:30</time><div><h3>Interlinked Finale</h3><p>Technology meets performance — Main stage</p></div><span>FUSION</span></article>
+      </div>
+    </section>
+    <section id="register" class="section registration reveal">
+      <div class="section-copy"><p class="eyebrow">JOIN THE CONNECTION</p><h2>Make your <em>mark.</em></h2><p>Choose your arena, bring your talent and be a part of the ARYA experience. Find your people, share your ideas and create something unforgettable.</p></div>
+      <form id="registration-form">
+        <label for="name">Full name</label><input id="name" name="name" placeholder="Your name" required minlength="2" maxlength="80" autocomplete="name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Enter an email with a complete domain, such as you@example.com">
+        <label for="event-select">Select an event</label><select id="event-select" name="event" required><option value="">Choose your arena</option><option>Code Current</option><option>Rhythm Relay</option><option>Pixel &amp; Pulse</option><option>Robo Circuit</option><option>Motion Canvas</option><option>Interlinked Finale</option></select>
+        <button class="button" type="submit">Confirm registration ↗</button>
+        <small class="form-note">Your information is not sent to a server.</small>
+        <p id="confirmation" class="confirmation" role="status" aria-live="polite" hidden></p>
+      </form>
+    </section>
+    <section class="section faq reveal"><p class="eyebrow">GOOD TO KNOW</p><h2>Questions?</h2>
+      <details><summary>Who can participate?</summary><p>ARYA welcomes college students from all disciplines. Whether you build, perform or create, there is an arena for you.</p></details>
+      <details><summary>Do I need technical experience?</summary><p>No. ARYA offers both beginner-friendly cultural experiences and technical challenges.</p></details>
+      <details><summary>How do I register for an event?</summary><p>Choose an arena, fill in your details and confirm your selection. The confirmation appears on this page; your information is not sent to a server.</p></details>
+    </section>
+  </main>
+  <footer><div><a class="brand" href="#home">A R Y A<span>2027</span></a><p>Two worlds. One pulse.</p></div><div><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#register">Register</a></div><div><p>ARYA Festival · IIT Kharagpur</p><p>Contact: <a href="mailto:arya@example.com">arya@example.com</a></p><p><a href="https://www.instagram.com/" rel="noopener noreferrer" target="_blank">Instagram</a> · <a href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">LinkedIn</a></p><p>© 2027 ARYA Festival</p></div></footer>
+</body>
+</html>
